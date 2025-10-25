@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA Plus PGRI Cibinong</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* HEADER */
+        .header {
+            background-color: hwb(221 38% 21%);
+            padding: 25px;
+            text-align: center;
+            color: rgb(49, 47, 47);
+        }
+
+        /* MENU NAVBAR */
+        .nav_menu {
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        .nav_menu a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .nav_menu a:hover {
+            background-color: white;
+            color: rgb(0, 0, 0);
+        }
+
+        .nav_menu a.active {
+            background-color: rgb(67, 6, 211);
+            color: green;
+        }
+
+        /* KONTEN */
+        .row {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+        }
+
+        .columnA, .columnB, .columnC {
+            width: 32%;
+            text-align: justify;
+        }
+
+        h2 {
+            color: rgb(17, 16, 16);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media screen and (max-width: 800px) {
+            .row {
+                flex-direction: column;
+                align-items: center;
+            }
+            .columnA, .columnB, .columnC {
+                width: 90%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <div class="header">
+        <h2>SMA Plus PGRI Cibinong</h2>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="nav_menu">
+        <a href="#" class="active">Beranda</a>
+        <a href="page/studentday.html">Studentday</a>
+        <a href="page/kopasus-it.html">Kopassus IT</a>
+    </div>
+
+    <!-- KONTEN 3 KOLOM -->
+    <div class="row">
+        <div class="columnA">
+            <h2>Column A</h2>
+            <p>BMW M4 adalah mobil sport berperforma tinggi dari divisi motorsport BMW, BMW M GmbH...</p>
+        </div>
+
+        <div class="columnB">
+            <h2>Column B</h2>
+            <p>BMW M4 adalah mobil sport berperforma tinggi dari divisi motorsport BMW, BMW M GmbH...</p>
+        </div>
+
+        <div class="columnC">
+            <h2>Column C</h2>
+            <p>Puluhan buku yang disita dari para perusuh hingga aktivis yang diamankan di Yogyakarta...</p>
+        </div>
+    </div>
+</body>
+</html>
